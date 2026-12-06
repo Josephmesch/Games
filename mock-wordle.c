@@ -1,4 +1,4 @@
-// Wordle
+// Knockoff of the popular game Wordle
 // Joseph Mesch
 // 11/03/26
 
